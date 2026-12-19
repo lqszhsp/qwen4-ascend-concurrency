@@ -1,0 +1,3 @@
+Copyright 2026 lqszhsp
+
+This project includes documentation and example client code for Qwen4 concurrent inference on Ascend. The model weights and vendor runtime are not included.
